@@ -35,7 +35,7 @@ jobs:
         run: npm ci
 
       - name: Build website
-        run: npm run build
+        run: npm install
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
